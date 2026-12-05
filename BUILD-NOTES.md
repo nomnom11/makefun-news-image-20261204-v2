@@ -7,14 +7,24 @@
   (public, created 2026-12-05T22:23:39Z, after bounty open).
 - Kit: v1 kit reused (rules unchanged per Peneliti §1.3); kit init anchor
   24a5a8f1956d22137b681fb76f91527fffd95a1b, drand round 34568546.
-- Image: 1024x1024 PNG mode P, 16-colour adaptive palette, 49,608 bytes
+- Image: 1024x1024 PNG mode P, 16-colour adaptive palette, 49,010 bytes
   (target <50 KB met). Masthead "FRIDAY 4 DECEMBER 2026", lead strip US
   jobs shock −6,000 payrolls, Kim strip, 6x6 grid = 36 panels (24 FRI +
   14 THU/WED), every panel date-labelled. Total stories in image: 38.
 - Determinism: main.py (stdlib os/shutil only, copy + atomic rename)
   run 2x via `python3 -P -s` from /tmp — exit 0 both, sha256 identical:
-  86fe840d4f54697a088d4f1f49ad9b14e89fd0c9c0459936d404da9025e7dd91.
+  12a28bd1a0a328e1c43aa83f4c2457591b08e80313bc8aabbc20541eac3015eb.
   Output mode 0644.
+- QA fix 6 Dec ~05:35 WIB (1 BLOCKER): jury-note legend claimed "EVERY
+  STORY HAPPENED, OR WAS FIRST REPORTED, ON 4 DECEMBER 2026" while 14
+  panels are THU/WED (3/2 Dec) — internal contradiction, jury criterion
+  #3. Legend changed to "FRI = TODAY (4 DEC) • THU = YESTERDAY • WED =
+  TWO DAYS AGO — EACH PANEL IS DATE-LABELLED" (same font size 13, no
+  clipping). Regression test tests/legend_date_check.py added (4/4 pass:
+  old wording flagged, scoped alternative + current wording pass, note
+  fits 1000 px at size 13). Pre-quantization RGB diff old-vs-new confined
+  to legend rows 134-145 only — no other image change. Entry re-rendered:
+  49,010 bytes, sha256 12a28bd1... (replaces 86fe840d..., 49,608 bytes).
 - Thumbnails: 256px and 128px renders checked — masthead date + lead
   headline readable, grid structure clear.
 - Visual defects fixed after first render: (1) jury-note line clipped at
