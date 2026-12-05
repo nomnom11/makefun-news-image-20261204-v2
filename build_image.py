@@ -327,7 +327,7 @@ def main():
 
     # ---- jury note (auto-fit so it never clips at the edges)
     note = ("FRI = TODAY (4 DEC)  \u2022  THU = YESTERDAY  \u2022  WED = TWO DAYS AGO  \u2014  "
-            "EVERY STORY HAPPENED, OR WAS FIRST REPORTED, ON 4 DECEMBER 2026")
+            "EACH PANEL IS DATE-LABELLED")
     nsize = 13
     while nsize > 9:
         f_note = font(F_REG, nsize)
